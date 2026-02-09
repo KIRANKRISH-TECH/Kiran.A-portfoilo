@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff7a18;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: #000;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-top: 100px;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.primary {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: #000;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #555;
+  color: #fff;
+}
+
+/* Crypto animation */
+/* .crypto-animation {
+  position: relative;
+  margin-top: 80px;
+  height: 200px;
+}
+
+.coin {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  position: absolute;
+  animation: float 4s infinite ease-in-out;
+}
+
+.coin1 {
+  left: 35%;
+  animation-delay: 0s;
+}
+
+.coin2 {
+  left: 50%;
+  transform: rotate(45deg);
+  animation-delay: 1s;
+}
+
+.coin3 {
+  left: 65%;
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-30px) rotate(20deg); }
+  100% { transform: translateY(0) rotate(0); }
+} */
+.crypto-animation{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:80px;
+    position:relative;
+}
+
+/* Animated Eyes Image */
+.eye-animation{
+    width:320px;
+    animation: floatEye 4s ease-in-out infinite,
+               glowEye 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px purple);
+}
+
+/* Floating animation */
+@keyframes floatEye{
+    0%{ transform:translateY(0px);}
+    50%{ transform:translateY(-25px);}
+    100%{ transform:translateY(0px);}
+}
+
+/* Glow pulse animation */
+@keyframes glowEye{
+    0%{ filter:drop-shadow(0 0 10px purple);}
+    50%{ filter:drop-shadow(0 0 35px violet);}
+    100%{ filter:drop-shadow(0 0 10px purple);}
+}

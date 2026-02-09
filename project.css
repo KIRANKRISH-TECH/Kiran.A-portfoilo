@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#000;
+}
+
+.logo{
+    color:#ff7a18;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#ccc;
+}
+
+.navbar a:hover,
+.active{
+    color:#ff7a18;
+}
+
+/* Projects Section */
+.projects{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.projects h1{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* Cards Layout */
+.project-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+/* Animated Card */
+.card{
+    width:300px;
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #222;
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 15px 40px rgba(255,122,24,0.3);
+}
+
+/* Glow effect */
+.card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(120deg,transparent,#ff7a18,transparent);
+    opacity:0;
+    transition:.4s;
+}
+
+.card:hover::before{
+    opacity:1;
+}
+
+.card h3{
+    color:#ff7a18;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#aaa;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.card button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(135deg,#ff7a18,#ffb347);
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+}

@@ -160,3 +160,17 @@ body {
     50%{ filter:drop-shadow(0 0 35px violet);}
     100%{ filter:drop-shadow(0 0 10px purple);}
 }
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#00c3ff;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0099cc;
+}

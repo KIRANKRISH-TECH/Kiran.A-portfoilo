@@ -1,111 +1,161 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
 }
 
-body{
-    background:#0a0a0a;
-    color:#fff;
+body {
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    color: #fff;
+    min-height: 100vh;
 }
 
 /* Navbar */
-.navbar{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 60px;
-    background:#000;
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
 }
 
-.logo{
-    color:#ff7a18;
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00ffe0;
 }
 
-.navbar ul{
-    list-style:none;
-    display:flex;
-    gap:25px;
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
 }
 
-.navbar a{
-    text-decoration:none;
-    color:#ccc;
+.navbar ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
-.navbar a:hover,
-.active{
-    color:#ff7a18;
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #00ffe0;
 }
 
 /* Projects Section */
-.projects{
-    text-align:center;
-    padding:60px 20px;
+.projects {
+    text-align: center;
+    padding: 80px 20px;
 }
 
-.projects h1{
-    font-size:40px;
-    margin-bottom:40px;
+.projects h1 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #00ffe0;
+    text-shadow: 2px 2px 8px #000;
 }
 
-/* Cards Layout */
-.project-container{
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
+/* Project Cards Container */
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
 }
 
-/* Animated Card */
-.card{
-    width:300px;
-    background:#111;
-    padding:25px;
-    border-radius:15px;
-    border:1px solid #222;
-    transition:0.4s;
-    position:relative;
-    overflow:hidden;
+/* Individual Cards */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 300px;
+    flex: 1 1 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
 }
 
-.card:hover{
-    transform:translateY(-12px);
-    box-shadow:0 15px 40px rgba(255,122,24,0.3);
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #ff7a18;
 }
 
-/* Glow effect */
-.card::before{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(120deg,transparent,#ff7a18,transparent);
-    opacity:0;
-    transition:.4s;
+.card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #ccc;
+    line-height: 1.5;
 }
 
-.card:hover::before{
-    opacity:1;
+/* Button inside cards */
+.card .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(135deg, #00c3ff, #ff00c8);
+    transition: 0.3s;
 }
 
-.card h3{
-    color:#ff7a18;
-    margin-bottom:15px;
+.card .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00c3ff;
 }
 
-.card p{
-    color:#aaa;
-    font-size:14px;
-    margin-bottom:20px;
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #00ffe0;
 }
 
-.card button{
-    padding:10px 20px;
-    border:none;
-    border-radius:20px;
-    background:linear-gradient(135deg,#ff7a18,#ffb347);
-    color:#000;
-    font-weight:bold;
-    cursor:pointer;
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .projects h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .projects h1 {
+        font-size: 28px;
+    }
+
+    .project-container {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects h1 {
+        font-size: 24px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+
+    .card .btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
 }
